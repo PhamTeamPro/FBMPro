@@ -1,6 +1,6 @@
 {
   "version": "3.3.2",
-  "url": "https://github.com/PhamTeamPro/FBMPro/releases/download/v3.3.2/FBMPro.exe",
+  "download_url": "https://github.com/PhamTeamPro/FBMPro/releases/download/v3.3.2/FBMPro.exe",
   "sha256": "0e578a4fcdd49a12ea57d40a40aa083fa94473fd09400260928a51f150432a4c",
   "notes": "Tích hợp sẵn ffmpeg trong FBMPro.exe (không cần cài/tìm ffmpeg.exe); sửa lỗi ảnh JPG/PNG hiển thị 0 FPS / màn đen trên Camera ảo (chuyển đổi chuẩn YUV4MPEG2 30fps, tự căn chẵn độ phân giải); che sạch tên đường dẫn file trong Webcam Name."
 }
