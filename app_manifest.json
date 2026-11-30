@@ -1,6 +1,6 @@
 {
   "version": "3.3.1",
   "download_url": "https://github.com/PhamTeamPro/FBMPro/releases/download/v3.3.1/FBMPro.exe",
-  "sha256": "66c78347b91803d56f809f6de9660ffc2d68a515799f9ec1539bd6d2b6fb2c77",
-  "notes": "Thêm Camera & Mic ảo Native (hỗ trợ ảnh/video/âm thanh), che nhãn thiết bị Windows/Android"
+  "sha256": "25583a5ae2ec79d981c016956587ba4a6359a33fb73505ae61e4e5a96ed8def6",
+  "notes": "Thêm Camera & Mic ảo Native (hỗ trợ ảnh/video/âm thanh), che nhãn thiết bị Windows/Android, tối ưu tự khởi động lại sau OTA"
 }
