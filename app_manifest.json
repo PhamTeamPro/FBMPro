@@ -1,6 +1,6 @@
 {
-  "version": "3.3.0",
-  "download_url": "https://raw.githubusercontent.com/PhamTeamPro/FBMPro/main/FBMPro.exe",
-  "sha256": "",
-  "notes": "Cập nhật Android Mobile, Thùng rác 7 ngày, hiển thị IPv4"
+  "version": "3.3.1",
+  "download_url": "https://github.com/PhamTeamPro/FBMPro/releases/download/v3.3.1/FBMPro.exe",
+  "sha256": "66c78347b91803d56f809f6de9660ffc2d68a515799f9ec1539bd6d2b6fb2c77",
+  "notes": "Thêm Camera & Mic ảo Native (hỗ trợ ảnh/video/âm thanh), che nhãn thiết bị Windows/Android"
 }
